@@ -1,3 +1,4 @@
+/Least_common_multiple
 module lcm_controller(
 input clk,
 input reset,
